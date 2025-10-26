@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/madhurakhandkar/Documents/ASCIIArtMaker/ascii_art'
+relocations:     []
+...
